@@ -81,16 +81,10 @@ Profissional de Infraestrutura e DevOps focado na sustentação, automação e s
 
 ---
 
-### 🛡️ Cibersegurança & Estatísticas
+### 🛡️ Cibersegurança
 
 <div align="center">
-  <!-- Opcional: troque SEU_USER_THM pelo seu usuário no TryHackMe para exibir o card ao vivo -->
-  <!-- <img src="https://tryhackme-badges.s3.amazonaws.com/SEU_USER_THM.png" alt="TryHackMe Badge" /><br><br> -->
-
-  <a href="https://github.com/TxGigaxT">
-    <img src="https://github-readme-stats.vercel.app/api?username=TxGigaxT&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  </a>
-  <a href="https://github.com/TxGigaxT">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TxGigaxT&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <a href="https://tryhackme.com/p/TxGigaxT" target="_blank">
+    <img src="https://cdn-images.tryhackme.com/public-profile/TxGigaxT/badge-dark-cebb0ce1576e.png" alt="TxGigaxT's TryHackMe badge." width="400" />
   </a>
 </div>
